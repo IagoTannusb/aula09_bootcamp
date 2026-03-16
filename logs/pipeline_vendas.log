@@ -1,0 +1,152 @@
+2026-03-14 08:21:51.376 | INFO     | etl:pipeline_calcular_vendas:58 - === Iniciando processamento do Pipeline de vendas ===
+2026-03-14 08:21:51.376 | INFO     | etl:mesclar_arquivos_json:11 - Buscando os arquivos JSON no diretório com o padrão: data/*.json
+2026-03-14 08:21:51.390 | ERROR    | __main__:<module>:16 - An error has been caught in function '<module>', process 'MainProcess' (67299), thread 'MainThread' (124432143424384):
+Traceback (most recent call last):
+
+> File "/home/iagotannus/projects/aula09_bootcamp/pipeline.py", line 16, in <module>
+    pipeline_calcular_vendas(
+    └ <function pipeline_calcular_vendas at 0x712b77729c60>
+
+  File "/home/iagotannus/projects/aula09_bootcamp/etl.py", line 61, in pipeline_calcular_vendas
+    meu_dataframe = mesclar_arquivos_json(caminho_entrada)
+                    │                     └ 'data/*.json'
+                    └ <function mesclar_arquivos_json at 0x712b9c29df80>
+
+  File "/home/iagotannus/projects/aula09_bootcamp/etl.py", line 27, in mesclar_arquivos_json
+    logger.success(f"{len(file_patah)} arquivos mesclados. Ttoal de linhas {len(merged_df)}")
+    │      │                                                                    └             Produto    Categoria  Quantidade  Venda        Data
+    │      │                                                                      0    Notebook Gamer  Eletrônicos           7   1500  2023-01-...
+    │      └ <function Logger.success at 0x712b9c29d760>
+    └ <loguru.logger handlers=[(id=1, level=10, sink=<stderr>), (id=2, level=20, sink='logs/pipeline_vendas.log')]>
+
+NameError: name 'file_patah' is not defined
+2026-03-14 08:24:54.588 | INFO     | etl:pipeline_calcular_vendas:58 - === Iniciando processamento do Pipeline de vendas ===
+2026-03-14 08:24:54.588 | INFO     | etl:mesclar_arquivos_json:11 - Buscando os arquivos JSON no diretório com o padrão: data/*.json
+2026-03-14 08:24:54.598 | ERROR    | __main__:<module>:16 - An error has been caught in function '<module>', process 'MainProcess' (67919), thread 'MainThread' (133319210802048):
+Traceback (most recent call last):
+
+> File "/home/iagotannus/projects/aula09_bootcamp/pipeline.py", line 16, in <module>
+    pipeline_calcular_vendas(
+    └ <function pipeline_calcular_vendas at 0x7940a6517060>
+
+  File "/home/iagotannus/projects/aula09_bootcamp/etl.py", line 60, in pipeline_calcular_vendas
+    meu_dataframe = mesclar_arquivos_json(caminho_entrada)
+                    │                     └ 'data/*.json'
+                    └ <function mesclar_arquivos_json at 0x7940cab85940>
+
+  File "/home/iagotannus/projects/aula09_bootcamp/etl.py", line 27, in mesclar_arquivos_json
+    logger.success(f"{len(file_patah)} arquivos mesclados. Ttoal de linhas {len(merged_df)}")
+    │      │                                                                    └             Produto    Categoria  Quantidade  Venda        Data
+    │      │                                                                      0    Notebook Gamer  Eletrônicos           7   1500  2023-01-...
+    │      └ <function Logger.success at 0x7940cab85120>
+    └ <loguru.logger handlers=[(id=1, level=10, sink=<stderr>), (id=2, level=20, sink='logs/pipeline_vendas.log')]>
+
+NameError: name 'file_patah' is not defined
+2026-03-14 08:25:50.624 | INFO     | etl:pipeline_calcular_vendas:58 - === Iniciando processamento do Pipeline de vendas ===
+2026-03-14 08:25:50.624 | INFO     | etl:mesclar_arquivos_json:11 - Buscando os arquivos JSON no diretório com o padrão: data/*.json
+2026-03-14 08:25:50.633 | ERROR    | __main__:<module>:16 - An error has been caught in function '<module>', process 'MainProcess' (68158), thread 'MainThread' (136421739428736):
+Traceback (most recent call last):
+
+> File "/home/iagotannus/projects/aula09_bootcamp/pipeline.py", line 16, in <module>
+    pipeline_calcular_vendas(
+    └ <function pipeline_calcular_vendas at 0x7c13033e3060>
+
+  File "/home/iagotannus/projects/aula09_bootcamp/etl.py", line 60, in pipeline_calcular_vendas
+    meu_dataframe = mesclar_arquivos_json(caminho_entrada)
+                    │                     └ 'data/*.json'
+                    └ <function mesclar_arquivos_json at 0x7c1327d89940>
+
+  File "/home/iagotannus/projects/aula09_bootcamp/etl.py", line 27, in mesclar_arquivos_json
+    logger.success(f"{len(file_patah)} arquivos mesclados. Ttoal de linhas {len(merged_df)}")
+    │      │                                                                    └             Produto    Categoria  Quantidade  Venda        Data
+    │      │                                                                      0    Notebook Gamer  Eletrônicos           7   1500  2023-01-...
+    │      └ <function Logger.success at 0x7c1327d89120>
+    └ <loguru.logger handlers=[(id=1, level=10, sink=<stderr>), (id=2, level=20, sink='logs/pipeline_vendas.log')]>
+
+NameError: name 'file_patah' is not defined
+2026-03-14 08:26:39.067 | INFO     | etl:pipeline_calcular_vendas:58 - === Iniciando processamento do Pipeline de vendas ===
+2026-03-14 08:26:39.067 | INFO     | etl:mesclar_arquivos_json:11 - Buscando os arquivos JSON no diretório com o padrão: data/*.json
+2026-03-14 08:26:39.073 | SUCCESS  | etl:mesclar_arquivos_json:27 - 22 arquivos mesclados. Ttoal de linhas 9
+2026-03-14 08:26:39.074 | INFO     | etl:kpi_total_vendas:33 - Calculando a coluna 'total' (venda * quantidade)...
+2026-03-14 08:26:39.095 | ERROR    | __main__:<module>:16 - An error has been caught in function '<module>', process 'MainProcess' (68399), thread 'MainThread' (139878760979328):
+Traceback (most recent call last):
+
+> File "/home/iagotannus/projects/aula09_bootcamp/pipeline.py", line 16, in <module>
+    pipeline_calcular_vendas(
+    └ <function pipeline_calcular_vendas at 0x7f37e9f93060>
+
+  File "/home/iagotannus/projects/aula09_bootcamp/etl.py", line 62, in pipeline_calcular_vendas
+    salvar_dados(df_total, formato_saida)
+    │            │         └ ['parquet', 'csv']
+    │            └             Produto    Categoria  Quantidade  Venda        Data  Total
+    │              0    Notebook Gamer  Eletrônicos           7   1500  2...
+    └ <function salvar_dados at 0x7f37ea89a5c0>
+
+  File "/home/iagotannus/projects/aula09_bootcamp/etl.py", line 53, in salvar_dados
+    df.to_parquet("data/dados.parquet")
+    │  └ <function DataFrame.to_parquet at 0x7f37ea1967a0>
+    └             Produto    Categoria  Quantidade  Venda        Data  Total
+      0    Notebook Gamer  Eletrônicos           7   1500  2...
+
+  File "/home/iagotannus/projects/aula09_bootcamp/.venv/lib/python3.12/site-packages/pandas/core/frame.py", line 3135, in to_parquet
+    return to_parquet(
+           └ <function to_parquet at 0x7f37e9b287c0>
+  File "/home/iagotannus/projects/aula09_bootcamp/.venv/lib/python3.12/site-packages/pandas/io/parquet.py", line 486, in to_parquet
+    impl = get_engine(engine)
+           │          └ 'auto'
+           └ <function get_engine at 0x7f37e9b28680>
+  File "/home/iagotannus/projects/aula09_bootcamp/.venv/lib/python3.12/site-packages/pandas/io/parquet.py", line 68, in get_engine
+    raise ImportError(
+
+ImportError: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors:
+ - `Import pyarrow` failed. pyarrow is required for parquet support. Use pip or conda to install the pyarrow package.
+ - `Import fastparquet` failed. fastparquet is required for parquet support. Use pip or conda to install the fastparquet package.
+2026-03-14 08:26:52.287 | INFO     | etl:pipeline_calcular_vendas:58 - === Iniciando processamento do Pipeline de vendas ===
+2026-03-14 08:26:52.287 | INFO     | etl:mesclar_arquivos_json:11 - Buscando os arquivos JSON no diretório com o padrão: data/*.json
+2026-03-14 08:26:52.294 | SUCCESS  | etl:mesclar_arquivos_json:27 - 22 arquivos mesclados. Ttoal de linhas 9
+2026-03-14 08:26:52.294 | INFO     | etl:kpi_total_vendas:33 - Calculando a coluna 'total' (venda * quantidade)...
+2026-03-14 08:26:52.295 | ERROR    | __main__:<module>:16 - An error has been caught in function '<module>', process 'MainProcess' (68532), thread 'MainThread' (123275673242496):
+Traceback (most recent call last):
+
+> File "/home/iagotannus/projects/aula09_bootcamp/pipeline.py", line 16, in <module>
+    pipeline_calcular_vendas(
+    └ <function pipeline_calcular_vendas at 0x701e34d37060>
+
+  File "/home/iagotannus/projects/aula09_bootcamp/etl.py", line 62, in pipeline_calcular_vendas
+    salvar_dados(df_total, formato_saida)
+    │            │         └ ['parquet', 'csv']
+    │            └             Produto    Categoria  Quantidade  Venda        Data  Total
+    │              0    Notebook Gamer  Eletrônicos           7   1500  2...
+    └ <function salvar_dados at 0x701e3563e5c0>
+
+  File "/home/iagotannus/projects/aula09_bootcamp/etl.py", line 53, in salvar_dados
+    df.to_parquet("data/dados.parquet")
+    │  └ <function DataFrame.to_parquet at 0x701e34f727a0>
+    └             Produto    Categoria  Quantidade  Venda        Data  Total
+      0    Notebook Gamer  Eletrônicos           7   1500  2...
+
+  File "/home/iagotannus/projects/aula09_bootcamp/.venv/lib/python3.12/site-packages/pandas/core/frame.py", line 3135, in to_parquet
+    return to_parquet(
+           └ <function to_parquet at 0x701e348cc7c0>
+  File "/home/iagotannus/projects/aula09_bootcamp/.venv/lib/python3.12/site-packages/pandas/io/parquet.py", line 486, in to_parquet
+    impl = get_engine(engine)
+           │          └ 'auto'
+           └ <function get_engine at 0x701e348cc680>
+  File "/home/iagotannus/projects/aula09_bootcamp/.venv/lib/python3.12/site-packages/pandas/io/parquet.py", line 68, in get_engine
+    raise ImportError(
+
+ImportError: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors:
+ - `Import pyarrow` failed. pyarrow is required for parquet support. Use pip or conda to install the pyarrow package.
+ - `Import fastparquet` failed. fastparquet is required for parquet support. Use pip or conda to install the fastparquet package.
+2026-03-14 08:27:43.301 | INFO     | etl:pipeline_calcular_vendas:58 - === Iniciando processamento do Pipeline de vendas ===
+2026-03-14 08:27:43.302 | INFO     | etl:mesclar_arquivos_json:11 - Buscando os arquivos JSON no diretório com o padrão: data/*.json
+2026-03-14 08:27:43.314 | SUCCESS  | etl:mesclar_arquivos_json:27 - 22 arquivos mesclados. Ttoal de linhas 9
+2026-03-14 08:27:43.315 | INFO     | etl:kpi_total_vendas:33 - Calculando a coluna 'total' (venda * quantidade)...
+2026-03-14 08:27:43.475 | SUCCESS  | etl:salvar_dados:54 - Arquivo salvo com sucesso em: data/dados.parquet
+2026-03-14 08:27:43.480 | SUCCESS  | etl:salvar_dados:51 - Arquivo salvo com sucesso em: data/dados.csv
+2026-03-14 08:27:43.481 | INFO     | etl:pipeline_calcular_vendas:64 - === Pipeline concluído com sucesso ===
+
